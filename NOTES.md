@@ -23,3 +23,4 @@ Short notes and tips I collect while working on this.
 - **2026-11-20** — Prometheus retention at 30d is ~2 GB with current scrape targets
 - **2026-11-22** — Homepage: added widgets for Proxmox and Uptime Kuma
 - **2026-11-24** — Debian: unattended-upgrades log looks clean this week
+- **2026-11-29** — Tailscale: moved admin UIs behind tag:admin in ACLs
