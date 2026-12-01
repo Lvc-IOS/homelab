@@ -25,3 +25,4 @@ Short notes and tips I collect while working on this.
 - **2026-11-24** — Debian: unattended-upgrades log looks clean this week
 - **2026-11-29** — Tailscale: moved admin UIs behind tag:admin in ACLs
 - **2026-12-01** — NPM: enabled HTTP/2 and HSTS on all proxy hosts
+- **2026-12-01** — Docker: `docker system prune -af --volumes` freed 14 GB of old images
