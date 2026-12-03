@@ -27,3 +27,4 @@ Short notes and tips I collect while working on this.
 - **2026-12-01** — NPM: enabled HTTP/2 and HSTS on all proxy hosts
 - **2026-12-01** — Docker: `docker system prune -af --volumes` freed 14 GB of old images
 - **2026-12-02** — NPM: enabled HTTP/2 and HSTS on all proxy hosts
+- **2026-12-03** — Docker: `docker system prune -af --volumes` freed 14 GB of old images
