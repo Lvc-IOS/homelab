@@ -30,3 +30,4 @@ Short notes and tips I collect while working on this.
 - **2026-12-03** — Docker: `docker system prune -af --volumes` freed 14 GB of old images
 - **2026-12-05** — Open WebUI: pinned model list to llama3.1:8b, mistral and qwen2.5-coder
 - **2026-12-06** — Homepage: added widgets for Proxmox and Uptime Kuma
+- **2026-12-07** — NPM: enabled HTTP/2 and HSTS on all proxy hosts
