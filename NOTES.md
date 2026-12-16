@@ -33,3 +33,4 @@ Short notes and tips I collect while working on this.
 - **2026-12-07** — NPM: enabled HTTP/2 and HSTS on all proxy hosts
 - **2026-12-09** — NPM: enabled HTTP/2 and HSTS on all proxy hosts
 - **2026-12-11** — Open WebUI: pinned model list to llama3.1:8b, mistral and qwen2.5-coder
+- **2026-12-16** — Debian: unattended-upgrades log looks clean this week
