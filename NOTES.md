@@ -37,3 +37,4 @@ Short notes and tips I collect while working on this.
 - **2026-12-21** — Homepage: added widgets for Proxmox and Uptime Kuma
 - **2026-12-22** — Cloudflare tunnel: rotated token and restarted cloudflared
 - **2026-12-24** — Cloudflare tunnel: rotated token and restarted cloudflared
+- **2026-12-25** — Prometheus retention at 30d is ~2 GB with current scrape targets
