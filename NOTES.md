@@ -40,3 +40,4 @@ Short notes and tips I collect while working on this.
 - **2026-12-25** — Prometheus retention at 30d is ~2 GB with current scrape targets
 - **2026-12-26** — NPM: enabled HTTP/2 and HSTS on all proxy hosts
 - **2026-12-26** — PBS: verified last week's backup by restoring to VM 999
+- **2026-12-27** — Cloudflare tunnel: rotated token and restarted cloudflared
