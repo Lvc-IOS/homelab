@@ -42,3 +42,4 @@ Short notes and tips I collect while working on this.
 - **2026-12-26** — PBS: verified last week's backup by restoring to VM 999
 - **2026-12-27** — Cloudflare tunnel: rotated token and restarted cloudflared
 - **2026-12-29** — Docker: `docker system prune -af --volumes` freed 14 GB of old images
+- **2026-12-29** — Grafana: imported Node Exporter Full dashboard (ID 1860)
